@@ -1,0 +1,14 @@
+project:
+  outputs:
+    dev:
+      account: KZ51161.AZURE_SWITZERLANDN.azure
+      database: DBT_TEST
+      password: Abcd+1234
+      role: dev_role
+      schema: public
+      threads: 1
+      type: snowflake
+      user: dbt_user
+      warehouse: CORTEX_SEARCH_TUTORIAL_WH
+  target: dev
+
